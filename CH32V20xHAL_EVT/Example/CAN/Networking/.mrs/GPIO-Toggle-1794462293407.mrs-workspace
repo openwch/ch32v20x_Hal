@@ -1,0 +1,27 @@
+{
+	"folders": [
+        {
+            "name": ".mrs",
+            "path": "."
+        },
+        {
+            "name": "V203_UART_HAL",
+            "path": "../../../../../../新建文件夹 (6)/4，程序源码/V203_UART_HAL"
+        }
+    ],
+	"settings": {
+		"mrs.workspace.type": "project",
+		"files.associations": {
+			"*.c": "c",
+			"*.h": "cpp",
+			"*.hxx": "cpp",
+			"*.hpp": "cpp",
+			"*.c++": "cpp",
+			"*.cpp": "cpp",
+			"*.cxx": "cpp",
+			"*.cc": "cpp",
+			"*.hh": "cpp",
+			"*.h++": "cpp"
+		}
+	}
+}

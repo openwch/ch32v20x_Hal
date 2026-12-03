@@ -1,0 +1,436 @@
+{
+	"folders": [
+        {
+            "name": ".mrs",
+            "path": "."
+        },
+        {
+            "name": "Toggle",
+            "path": ".."
+        },
+        {
+            "name": "Calculation",
+            "path": "../../../CRC/Calculation"
+        },
+        {
+            "name": "RNG",
+            "path": "../../../RNG/RNG"
+        },
+        {
+            "name": "AnalogWatchdog",
+            "path": "../../../ADC/AnalogWatchdog"
+        },
+        {
+            "name": "Auto_Injection",
+            "path": "../../../ADC/Auto_Injection"
+        },
+        {
+            "name": "Discontinuous_mode",
+            "path": "../../../ADC/Discontinuous_mode"
+        },
+        {
+            "name": "DMA",
+            "path": "../../../ADC/DMA"
+        },
+        {
+            "name": "DualADC_AlternateTrigger",
+            "path": "../../../ADC/DualADC_AlternateTrigger"
+        },
+        {
+            "name": "DualADC_Combined_RegInjectionSimul",
+            "path": "../../../ADC/DualADC_Combined_RegInjectionSimul"
+        },
+        {
+            "name": "DualADC_FastInterleaved",
+            "path": "../../../ADC/DualADC_FastInterleaved"
+        },
+        {
+            "name": "DualADC_InjectionSimul",
+            "path": "../../../ADC/DualADC_InjectionSimul"
+        },
+        {
+            "name": "DualADC_RegSimul",
+            "path": "../../../ADC/DualADC_RegSimul"
+        },
+        {
+            "name": "DualADC_SlowInterleaved",
+            "path": "../../../ADC/DualADC_SlowInterleaved"
+        },
+        {
+            "name": "ExtLines_Trigger",
+            "path": "../../../ADC/ExtLines_Trigger"
+        },
+        {
+            "name": "Internal_Temperature",
+            "path": "../../../ADC/Internal_Temperature"
+        },
+        {
+            "name": "TIM_Trigger",
+            "path": "../../../ADC/TIM_Trigger"
+        },
+        {
+            "name": "Gradient",
+            "path": "../../../ARGB/Gradient"
+        },
+        {
+            "name": "PollingFilling",
+            "path": "../../../ARGB/PollingFilling"
+        },
+        {
+            "name": "BKP",
+            "path": "../../../BKP/BKP"
+        },
+        {
+            "name": "Networking",
+            "path": "../../../CAN/Networking"
+        },
+        {
+            "name": "TestMode",
+            "path": "../../../CAN/TestMode"
+        },
+        {
+            "name": "Time-triggered",
+            "path": "../../../CAN/Time-triggered"
+        },
+        {
+            "name": "DMA",
+            "path": "../../../DAC/DMA"
+        },
+        {
+            "name": "DualDAC_SineWave",
+            "path": "../../../DAC/DualDAC_SineWave"
+        },
+        {
+            "name": "DualDAC_Triangle",
+            "path": "../../../DAC/DualDAC_Triangle"
+        },
+        {
+            "name": "Exit_9_Trig",
+            "path": "../../../DAC/Exit_9_Trig"
+        },
+        {
+            "name": "Noise_Generation",
+            "path": "../../../DAC/Noise_Generation"
+        },
+        {
+            "name": "Normal_OUT",
+            "path": "../../../DAC/Normal_OUT"
+        },
+        {
+            "name": "Timer_Trig",
+            "path": "../../../DAC/Timer_Trig"
+        },
+        {
+            "name": "MEM2MEM",
+            "path": "../../../DMA/MEM2MEM"
+        },
+        {
+            "name": "TFTLCD",
+            "path": "../../../DVP/TFTLCD"
+        },
+        {
+            "name": "UART",
+            "path": "../../../DVP/UART"
+        },
+        {
+            "name": "EXTI",
+            "path": "../../../EXTI/EXTI"
+        },
+        {
+            "name": "Program",
+            "path": "../../../FLASH/Program"
+        },
+        {
+            "name": "LCD",
+            "path": "../../../FSMC/LCD"
+        },
+        {
+            "name": "NANDFLASH",
+            "path": "../../../FSMC/NANDFLASH"
+        },
+        {
+            "name": "NORFLASH",
+            "path": "../../../FSMC/NORFLASH"
+        },
+        {
+            "name": "SRAM",
+            "path": "../../../FSMC/SRAM"
+        },
+        {
+            "name": "10bit_Mode",
+            "path": "../../../I2C/10bit_Mode"
+        },
+        {
+            "name": "7bit_Interrupt_Mode",
+            "path": "../../../I2C/7bit_Interrupt_Mode"
+        },
+        {
+            "name": "7bit_Mode",
+            "path": "../../../I2C/7bit_Mode"
+        },
+        {
+            "name": "DMA",
+            "path": "../../../I2C/DMA"
+        },
+        {
+            "name": "EEPROM",
+            "path": "../../../I2C/EEPROM"
+        },
+        {
+            "name": "PEC",
+            "path": "../../../I2C/PEC"
+        },
+        {
+            "name": "DMA",
+            "path": "../../../I2S/DMA"
+        },
+        {
+            "name": "HostRx_SlaveTx",
+            "path": "../../../I2S/HostRx_SlaveTx"
+        },
+        {
+            "name": "DMA_Controller",
+            "path": "../../../I3C/DMA_Controller"
+        },
+        {
+            "name": "IWDG",
+            "path": "../../../IWDG/IWDG"
+        },
+        {
+            "name": "Display",
+            "path": "../../../LTDC/Display"
+        },
+        {
+            "name": "OPA",
+            "path": "../../../OPA/OPA"
+        },
+        {
+            "name": "PSRAM",
+            "path": "../../../PSRAM/PSRAM"
+        },
+        {
+            "name": "PVD_VoltageJudger",
+            "path": "../../../PWR/PVD_VoltageJudger"
+        },
+        {
+            "name": "PVD_Wakeup",
+            "path": "../../../PWR/PVD_Wakeup"
+        },
+        {
+            "name": "Sleep_Mode",
+            "path": "../../../PWR/Sleep_Mode"
+        },
+        {
+            "name": "Standby_Mode",
+            "path": "../../../PWR/Standby_Mode"
+        },
+        {
+            "name": "Standby_RAM_Application",
+            "path": "../../../PWR/Standby_RAM_Application"
+        },
+        {
+            "name": "Standby_RAM_LV_Mode",
+            "path": "../../../PWR/Standby_RAM_LV_Mode"
+        },
+        {
+            "name": "Standby_RAM_Mode",
+            "path": "../../../PWR/Standby_RAM_Mode"
+        },
+        {
+            "name": "Stop_Mode_RTC_WakeUp",
+            "path": "../../../PWR/Stop_Mode_RTC_WakeUp"
+        },
+        {
+            "name": "Stop_Mode",
+            "path": "../../../PWR/Stop_Mode"
+        },
+        {
+            "name": "Get_CLK",
+            "path": "../../../RCC/Get_CLK"
+        },
+        {
+            "name": "HSI_Calibration",
+            "path": "../../../RCC/HSI_Calibration"
+        },
+        {
+            "name": "LSI_Calibration",
+            "path": "../../../RCC/LSI_Calibration"
+        },
+        {
+            "name": "MCO",
+            "path": "../../../RCC/MCO"
+        },
+        {
+            "name": "Calendar",
+            "path": "../../../RTC/Calendar"
+        },
+        {
+            "name": "Calibrations",
+            "path": "../../../RTC/Calibrations"
+        },
+        {
+            "name": "eMMC",
+            "path": "../../../SDIO/eMMC"
+        },
+        {
+            "name": "SD",
+            "path": "../../../SDIO/SD"
+        },
+        {
+            "name": "1Lines_half-duplex",
+            "path": "../../../SPI/1Lines_half-duplex"
+        },
+        {
+            "name": "2Lines_FullDuplex",
+            "path": "../../../SPI/2Lines_FullDuplex"
+        },
+        {
+            "name": "CRC",
+            "path": "../../../SPI/CRC"
+        },
+        {
+            "name": "DMA_EXT",
+            "path": "../../../SPI/DMA_EXT"
+        },
+        {
+            "name": "DMA",
+            "path": "../../../SPI/DMA"
+        },
+        {
+            "name": "FLASH",
+            "path": "../../../SPI/FLASH"
+        },
+        {
+            "name": "FullDuplex_HardNSS",
+            "path": "../../../SPI/FullDuplex_HardNSS"
+        },
+        {
+            "name": "SDCARD",
+            "path": "../../../SPI/SDCARD"
+        },
+        {
+            "name": "Clock_Select",
+            "path": "../../../TIM/Clock_Select"
+        },
+        {
+            "name": "ComplementaryOutput_DeadTime",
+            "path": "../../../TIM/ComplementaryOutput_DeadTime"
+        },
+        {
+            "name": "Continuous",
+            "path": "../../../TIM/Continuous"
+        },
+        {
+            "name": "DMA",
+            "path": "../../../TIM/DMA"
+        },
+        {
+            "name": "Encoder",
+            "path": "../../../TIM/Encoder"
+        },
+        {
+            "name": "ExtTrigger_Start_Two_Timer",
+            "path": "../../../TIM/ExtTrigger_Start_Two_Timer"
+        },
+        {
+            "name": "Input_Capture",
+            "path": "../../../TIM/Input_Capture"
+        },
+        {
+            "name": "INT",
+            "path": "../../../TIM/INT"
+        },
+        {
+            "name": "One_Pulse",
+            "path": "../../../TIM/One_Pulse"
+        },
+        {
+            "name": "Output_Compare_Mode",
+            "path": "../../../TIM/Output_Compare_Mode"
+        },
+        {
+            "name": "PWM_6_Step",
+            "path": "../../../TIM/PWM_6_Step"
+        },
+        {
+            "name": "PWM_Output",
+            "path": "../../../TIM/PWM_Output"
+        },
+        {
+            "name": "PWM_Phase_shifted",
+            "path": "../../../TIM/PWM_Phase_shifted"
+        },
+        {
+            "name": "Synchro_ExtTrigger",
+            "path": "../../../TIM/Synchro_ExtTrigger"
+        },
+        {
+            "name": "Synchro_Timer",
+            "path": "../../../TIM/Synchro_Timer"
+        },
+        {
+            "name": "DMA_EXT",
+            "path": "../../../USART/DMA_EXT"
+        },
+        {
+            "name": "DMA",
+            "path": "../../../USART/DMA"
+        },
+        {
+            "name": "HalfDuplex",
+            "path": "../../../USART/HalfDuplex"
+        },
+        {
+            "name": "HardwareFlowControl",
+            "path": "../../../USART/HardwareFlowControl"
+        },
+        {
+            "name": "Idle_Recv",
+            "path": "../../../USART/Idle_Recv"
+        },
+        {
+            "name": "Interrupt",
+            "path": "../../../USART/Interrupt"
+        },
+        {
+            "name": "MultiProcessorCommunication",
+            "path": "../../../USART/MultiProcessorCommunication"
+        },
+        {
+            "name": "Polling",
+            "path": "../../../USART/Polling"
+        },
+        {
+            "name": "Printf",
+            "path": "../../../USART/Printf"
+        },
+        {
+            "name": "SynchronousMode",
+            "path": "../../../USART/SynchronousMode"
+        },
+        {
+            "name": "WWDG",
+            "path": "../../../WWDG/WWDG"
+        },
+        {
+            "name": "GetCLK",
+            "path": "../../../RCC/GetCLK"
+        }
+    ],
+	"settings": {
+		"mrs.workspace.type": "solution",
+		"mrs.workspace.slnLoaded": "e:\\Project\\Adapt-HAL-V407-MRRS-AI\\Example.wvsln",
+		"files.associations": {
+			"*.c": "c",
+			"*.h": "cpp",
+			"*.hxx": "cpp",
+			"*.hpp": "cpp",
+			"*.c++": "cpp",
+			"*.cpp": "cpp",
+			"*.cxx": "cpp",
+			"*.cc": "cpp",
+			"*.hh": "cpp",
+			"*.h++": "cpp"
+		}
+	}
+}
